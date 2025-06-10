@@ -2,7 +2,7 @@
 
 This is a simple circuit board that acts as a wiring hub for a http://free-mon.net/[Free-moN] module or section. It basically just replaces (some of) the terminal strips that one might use on a simple module and adds a 12 VDC linear regulator, a reversing relay, and LEDs to indicate power on the ACC and DCC busses.  Those are optional if you don't need or want.  If you want something other than 12 VDC, you can also just choose a different three-terminal regulator.
 
-You can pull a parts list from the KiCad files or just use https://www.digikey.com/en/mylists/list/TCJ77X0DOZ/revision/AK3NO4QYGX[this DigiKey parts list] as a starting point.  Remember to remove the components that you don't need.  Currently version 1.2 of the board matches up with revision 1 of the DigiKey parts list.  If I do further revisions in the future, I'll have to make a table or something here to keep that straight.
+You can pull a parts list from the KiCad files or just use https://www.digikey.com/en/mylists/list/TCJ77X0DOZ/revision/PD3LS353VJ[this DigiKey parts list] as a starting point.  Remember to remove the components that you don't need.  Currently version 1.2 of the board matches up with revision 1 of the DigiKey parts list.  If I do further revisions in the future, I'll have to make a table or something here to keep that straight.
 
 image::https://github.com/dabridgham/Free-moN-Hub/assets/25225521/156f670d-695d-47d0-b1da-a7368a99c2aa[module]
 image::https://github.com/dabridgham/Free-moN-Hub/assets/25225521/024e5eb4-6901-4217-b04a-171c39396c6a[module-reverse-1]
